@@ -12,6 +12,7 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 - **TIPE**: gyroscopic stabilization of a monorail (CMG)
 - **Running**: chasing a sub-20 min 5 km, building up towards longer distances
 - **Photography** and the occasional video game
+- **Languages**: i love learning new languages, i speak fluently French, English, and at an A2-B1 level : German and Russian. I have some knowledge in ancient greek and latin, which i useds to translate
 
 ## 🧰 Stack
 
