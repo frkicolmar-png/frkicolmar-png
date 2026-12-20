@@ -12,7 +12,7 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 - **TIPE**: gyroscopic stabilization of a monorail (CMG)
 - **Running**: chasing a sub-20 min 5 km, building up towards longer distances
 - **Photography** and the occasional video game
-- 🌍 **Languages**: I love learning them. 🇫🇷 French and 🇬🇧 English are fluent, 🇩🇪 German and 🇷🇺 Russian are at A2-B1. I also have some 🏛️ Ancient Greek and Latin, which I used for translation.
+- 🌍 **Languages**: I love learning them. Fluent in <img src="https://flagcdn.com/w20/fr.png" alt="French" height="14"> French and <img src="https://flagcdn.com/w20/gb.png" alt="English" height="14"> English, A2-B1 in <img src="https://flagcdn.com/w20/de.png" alt="German" height="14"> German and <img src="https://flagcdn.com/w20/ru.png" alt="Russian" height="14"> Russian. I also have some 🏛️ Ancient Greek and Latin, which I used for translation.
 
 ## 🧰 Stack
 
