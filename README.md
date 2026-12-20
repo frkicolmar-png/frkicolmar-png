@@ -24,7 +24,7 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 
 - **I code in TeX.** Lab reports, exercise sheets, TikZ diagrams, custom `.sty` style. If it can be typeset, it will be.
 - **Python** for simulations, data and TP scripts (Monte-Carlo, curve fitting, plots).
-- **Web**: a Next.js site for a small business I run.
+- **Web**: a Next.js site for fun and to learn how to vibecode efficiently.
 - **Anki** for everything I need to remember, in tiny one-line cards.
 
 ## 🤖 How I build
