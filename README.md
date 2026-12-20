@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm François 👋
 
-<!--
-**frkicolmar-png/frkicolmar-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CPGE **PT\*** student in Nancy, based in Colmar. Aiming for the **Arts et Métiers Metz × KIT Karlsruhe** double degree.
 
-Here are some ideas to get you started:
+I like engineering, mechanics, clean maths, and things that compile on the first try.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚙️ What I'm into
+
+- **Engineering sciences**: thermo, fluid mechanics, mechanisms, power electronics
+- **TIPE**: gyroscopic stabilization of a monorail (CMG)
+- **Running**: chasing a sub-20 min 5 km, building up towards longer distances
+- **Photography** and the occasional video game
+
+## 🧰 Stack
+
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Anki](https://img.shields.io/badge/Anki-2C6FBB?style=flat&logo=anki&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
+
+- **I code in TeX.** Lab reports, exercise sheets, TikZ diagrams, custom `.sty` style. If it can be typeset, it will be.
+- **Python** for simulations, data and TP scripts (Monte-Carlo, curve fitting, plots).
+- **Web**: a Next.js site for fun and to learn how to vibecode efficiently.
+- **Anki** for everything I need to remember, in tiny one-line cards.
+
+## 🤖 How I build
+
+I **vibecode with Claude**. I describe what I want, iterate fast, and keep what works. I'm the one deciding what's right, the AI types faster than I do.
+
+```tex
+\documentclass{article}
+\usepackage{monstyle}   % my style, my rules
+\begin{document}
+Hello, world. \( \displaystyle e^{i\pi} + 1 = 0 \)
+\end{document}
+```
+
+## 📫 Contact
+
+Open an issue or a discussion on any repo, I'll see it.
+
+<sub>Built between two problem sets.</sub>
