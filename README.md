@@ -10,9 +10,9 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 
 - **Engineering sciences**: thermo, fluid mechanics, mechanisms, power electronics
 - **TIPE**: gyroscopic stabilization of a monorail (CMG)
-- **Running**: chasing a sub-20 min 5 km, building up towards longer distances
+- **Running**: chasing a sub-21 min 5 km, building up towards longer distances
 - **Photography** and the occasional video game
-- **Languages**: i love learning new languages, i speak fluently French, English, and at an A2-B1 level : German and Russian. I have some knowledge in ancient greek and latin, which i useds to translate
+- 🌍 **Languages**: I love learning them. 🇫🇷 French and 🇬🇧 English are fluent, 🇩🇪 German and 🇷🇺 Russian are at A2-B1. I also have some 🏛️ Ancient Greek and Latin, which I used for translation.
 
 ## 🧰 Stack
 
@@ -24,7 +24,7 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 
 - **I code in TeX.** Lab reports, exercise sheets, TikZ diagrams, custom `.sty` style. If it can be typeset, it will be.
 - **Python** for simulations, data and TP scripts (Monte-Carlo, curve fitting, plots).
-- **Web**: a Next.js site for fun and to learn how to vibecode efficiently.
+- **Web**: a Next.js site for a small business I run.
 - **Anki** for everything I need to remember, in tiny one-line cards.
 
 ## 🤖 How I build
@@ -41,6 +41,7 @@ Hello, world. \( \displaystyle e^{i\pi} + 1 = 0 \)
 
 ## 📫 Contact
 
-Open an issue or a discussion on any repo, I'll see it.
+- 📧 [kiener.francois.contact@gmail.com](mailto:kiener.francois.contact@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/françois-kiener/)
 
 <sub>Built between two problem sets.</sub>
