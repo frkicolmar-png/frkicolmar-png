@@ -10,7 +10,7 @@ I like engineering, mechanics, clean maths, and things that compile on the first
 
 - **Engineering sciences**: thermo, fluid mechanics, mechanisms, power electronics
 - **TIPE**: gyroscopic stabilization of a monorail (CMG)
-- **Running**: chasing a sub-21 min 5 km, building up towards longer distances
+- **Running**: chasing a sub-20 min 5 km, building up towards longer distances
 - **Photography** and the occasional video game
 - 🌍 **Languages**: I love learning them. 🇫🇷 French and 🇬🇧 English are fluent, 🇩🇪 German and 🇷🇺 Russian are at A2-B1. I also have some 🏛️ Ancient Greek and Latin, which I used for translation.
 
